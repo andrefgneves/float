@@ -34,6 +34,7 @@ Float's options are in CSS Loader:
 - **Cover size:** Small, Medium or Large
 - **Shelf blur:** how much the Shelf layout blurs the game's art behind the row
 - **Home tabs:** turn off to hide What's New, Friends and Recommended
+- **Game page:** turn off to keep Steam's own game page, for example when a plugin changes it
 - **Keyboard:** turn off to keep Steam's own on-screen keyboard
 - **Round avatar:** turn off for a square one
 - **Hide avatar frame:** turn off to show your Steam profile's avatar frame
